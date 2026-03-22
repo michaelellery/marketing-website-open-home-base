@@ -1,0 +1,575 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <!--
+     ______                            __
+    / ____/___  ____ ___  ____  __  __/ /____  _____
+   / /   / __ \/ __ `__ \/ __ \/ / / / __/ _ \/ ___/
+  / /___/ /_/ / / / / / / /_/ / /_/ / /_/  __/ /
+  \____/\____/_/ /_/ /_/ .___/\__,_/\__/\___/_/
+                      /_/
+          Created with Perplexity Computer
+          https://www.perplexity.ai/computer
+  -->
+
+  <!-- Perplexity Computer Attribution — SEO Meta Tags -->
+  <meta name="generator" content="Perplexity Computer">
+  <meta name="author" content="Perplexity Computer">
+  <meta property="og:see_also" content="https://www.perplexity.ai/computer">
+  <link rel="author" href="https://www.perplexity.ai/computer">
+
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Open Home Base — AI-Powered Home Management Platform</title>
+  <meta name="description" content="Open Home Base uses AI to find your manuals, schedule maintenance, and track every system across every property you own. Take control of your home today.">
+
+  <!-- Open Graph -->
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Open Home Base — AI-Powered Home Management Platform">
+  <meta property="og:description" content="Open Home Base uses AI to find your manuals, schedule maintenance, and track every system across every property you own.">
+  <meta property="og:url" content="https://dev.openhomebase.com">
+  <meta property="og:site_name" content="Open Home Base">
+  <meta property="og:image" content="./assets/images/hero-image.png">
+
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Open Home Base — AI-Powered Home Management Platform">
+  <meta name="twitter:description" content="Open Home Base uses AI to find your manuals, schedule maintenance, and track every system across every property you own.">
+  <meta name="twitter:image" content="./assets/images/hero-image.png">
+
+  <!-- Favicon (inline SVG encoded) -->
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cpath d='M16 3L3 14h3v14h8v-8h4v8h8V14h3L16 3z' fill='%232563eb'/%3E%3Ccircle cx='16' cy='16' r='2' fill='white'/%3E%3C/svg%3E">
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://api.fontshare.com" crossorigin>
+  <link href="https://api.fontshare.com/v2/css?f[]=cabinet-grotesk@400,500,700,800&f[]=general-sans@400,500,600,700&display=swap" rel="stylesheet">
+
+  <!-- Styles -->
+  <link rel="stylesheet" href="base.css">
+  <link rel="stylesheet" href="style.css">
+
+  <!-- JSON-LD Structured Data -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "SoftwareApplication",
+    "name": "Open Home Base",
+    "description": "AI-powered home management platform that helps homeowners track systems, find manuals, and schedule maintenance across all properties.",
+    "url": "https://dev.openhomebase.com",
+    "applicationCategory": "HomeApplication",
+    "operatingSystem": "Web",
+    "offers": {
+      "@type": "Offer",
+      "price": "0",
+      "priceCurrency": "USD"
+    },
+    "creator": {
+      "@type": "SoftwareApplication",
+      "name": "Perplexity Computer",
+      "url": "https://www.perplexity.ai/computer"
+    }
+  }
+  </script>
+</head>
+<body>
+  <!-- Skip Link -->
+  <a href="#main" class="sr-only" style="position:fixed;top:0;left:0;z-index:200;padding:1rem;background:var(--color-primary);color:#fff;text-decoration:none;" onfocus="this.style.position='fixed';this.style.clip='auto';this.style.width='auto';this.style.height='auto';" onblur="this.classList.add('sr-only')">Skip to content</a>
+
+  <!-- ════════════════════════════════════════════════════
+       1. NAVIGATION HEADER
+       ════════════════════════════════════════════════════ -->
+  <header class="header" id="header">
+    <div class="container header__inner">
+      <a href="#" class="header__logo" aria-label="Open Home Base - Home">
+        <svg width="32" height="32" viewBox="0 0 32 32" fill="none" aria-hidden="true">
+          <path d="M16 4L4 14.5V27a1 1 0 001 1h7v-8a1 1 0 011-1h6a1 1 0 011 1v8h7a1 1 0 001-1V14.5L16 4z" stroke="currentColor" stroke-width="2" stroke-linejoin="round" fill="none"/>
+          <circle cx="16" cy="17" r="2.5" stroke="currentColor" stroke-width="1.5" fill="none"/>
+          <path d="M16 14.5V12M18.2 15.8L19.8 14.2M13.8 15.8L12.2 14.2M16 19.5V21M18.2 18.2L19.8 19.8M13.8 18.2L12.2 19.8" stroke="currentColor" stroke-width="1.2" stroke-linecap="round"/>
+        </svg>
+        <span>Open Home Base</span>
+      </a>
+
+      <nav class="header__nav" aria-label="Main navigation">
+        <a href="#features">Features</a>
+        <a href="#how-it-works">How It Works</a>
+        <a href="#pricing">Pricing</a>
+      </nav>
+
+      <div class="header__actions">
+        <a href="https://dev.openhomebase.com" class="header__login" target="_blank" rel="noopener noreferrer">Log In</a>
+        <a href="https://dev.openhomebase.com/signup" class="btn--header" target="_blank" rel="noopener noreferrer">Get Started Free</a>
+
+        <button class="theme-toggle" data-theme-toggle aria-label="Switch to dark mode">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/>
+          </svg>
+        </button>
+
+        <button class="hamburger" aria-label="Open menu" aria-expanded="false" data-hamburger>
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
+            <line x1="4" y1="6" x2="20" y2="6"/>
+            <line x1="4" y1="12" x2="20" y2="12"/>
+            <line x1="4" y1="18" x2="20" y2="18"/>
+          </svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Mobile Menu -->
+  <div class="mobile-menu" id="mobile-menu" aria-hidden="true">
+    <a href="#features" data-mobile-link>Features</a>
+    <a href="#how-it-works" data-mobile-link>How It Works</a>
+    <a href="#pricing" data-mobile-link>Pricing</a>
+    <a href="https://dev.openhomebase.com" target="_blank" rel="noopener noreferrer" data-mobile-link>Log In</a>
+    <div class="mobile-menu__cta">
+      <a href="https://dev.openhomebase.com/signup" class="btn--primary" target="_blank" rel="noopener noreferrer">Get Started Free</a>
+    </div>
+  </div>
+
+  <main id="main">
+    <!-- ════════════════════════════════════════════════════
+         2. HERO SECTION
+         ════════════════════════════════════════════════════ -->
+    <section class="hero">
+      <div class="container">
+        <div class="hero__grid">
+          <div class="hero__content reveal">
+            <h1 class="hero__title">Your home, finally under control</h1>
+            <p class="hero__subtitle">Open Home Base uses AI to find your manuals, schedule your maintenance, and track every system across every property you own.</p>
+            <div class="hero__ctas">
+              <a href="https://dev.openhomebase.com/signup" class="btn--primary btn--primary--lg" target="_blank" rel="noopener noreferrer">Start Free</a>
+              <a href="#how-it-works" class="btn--secondary">See How It Works</a>
+            </div>
+          </div>
+          <div class="hero__image-wrapper reveal">
+            <img
+              src="./assets/images/hero-image.png"
+              alt="Open Home Base dashboard displayed on a tablet in a modern kitchen, showing property management overview with maintenance schedules and system tracking"
+              class="hero__image"
+              width="1200"
+              height="800"
+              loading="eager"
+              decoding="async"
+            >
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ════════════════════════════════════════════════════
+         3. SOCIAL PROOF BAR
+         ════════════════════════════════════════════════════ -->
+    <section class="social-proof" aria-label="Platform statistics">
+      <div class="container">
+        <div class="social-proof__inner">
+          <span class="social-proof__label">Trusted by homeowners managing 500+ systems</span>
+          <div class="social-proof__stats">
+            <div class="social-proof__stat">
+              <div class="social-proof__stat-value">500+</div>
+              <div class="social-proof__stat-label">Systems Tracked</div>
+            </div>
+            <div class="social-proof__stat">
+              <div class="social-proof__stat-value">1,200+</div>
+              <div class="social-proof__stat-label">Manuals Indexed</div>
+            </div>
+            <div class="social-proof__stat">
+              <div class="social-proof__stat-value">99.9%</div>
+              <div class="social-proof__stat-label">Uptime</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ════════════════════════════════════════════════════
+         4. FEATURE SECTIONS (alternating layout)
+         ════════════════════════════════════════════════════ -->
+    <div id="features">
+
+      <!-- Feature 1: AI Maintenance Scheduling -->
+      <section class="feature-section">
+        <div class="container">
+          <div class="feature__grid reveal">
+            <div class="feature__image-wrap">
+              <img
+                src="./assets/images/feature-maintenance.png"
+                alt="AI-generated maintenance schedule showing a 30-day timeline with color-coded tasks for HVAC filter change, water heater flush, and appliance inspections"
+                class="feature__image"
+                width="800"
+                height="600"
+                loading="lazy"
+                decoding="async"
+              >
+            </div>
+            <div class="feature__content">
+              <span class="feature__label">AI Maintenance</span>
+              <h2 class="feature__title">Maintenance on autopilot</h2>
+              <p class="feature__description">OHB reads your appliance manuals cover to cover, then generates a complete maintenance schedule — automatically. See what's overdue, what's due soon, and what's coming up on a visual 30-day timeline. No more guessing when to change filters or service your HVAC.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Feature 2: Add System from Photo -->
+      <section class="feature-section">
+        <div class="container">
+          <div class="feature__grid feature__grid--reversed reveal">
+            <div class="feature__image-wrap">
+              <img
+                src="./assets/images/feature-photo-scan.png"
+                alt="Smartphone camera scanning an appliance label, with AI identification overlay showing detected manufacturer, model number, and system type"
+                class="feature__image"
+                width="800"
+                height="600"
+                loading="lazy"
+                decoding="async"
+              >
+            </div>
+            <div class="feature__content">
+              <span class="feature__label">Photo Scan</span>
+              <h2 class="feature__title">Snap a photo. Done.</h2>
+              <p class="feature__description">Point your camera at any appliance label. OHB's AI identifies the manufacturer, model number, and system type — then automatically locates and downloads the complete manual. One photo replaces 20 minutes of searching for PDFs.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Feature 3: Smart Manual Finder -->
+      <section class="feature-section">
+        <div class="container">
+          <div class="feature__grid reveal">
+            <div class="feature__image-wrap">
+              <img
+                src="./assets/images/feature-manual-finder.png"
+                alt="OHB manual finder interface showing search results for appliance manuals with download, view, and AI analyze options"
+                class="feature__image"
+                width="800"
+                height="600"
+                loading="lazy"
+                decoding="async"
+              >
+            </div>
+            <div class="feature__content">
+              <span class="feature__label">Manual Finder</span>
+              <h2 class="feature__title">Every manual, instantly searchable</h2>
+              <p class="feature__description">OHB automatically locates, downloads, and indexes manuals for any home system. Then ask questions in plain English — "What temperature should my fridge be set to?" or "How do I reset the error code on my washer?" AI answers from your actual manual.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Feature 4: Multi-Property Dashboard -->
+      <section class="feature-section">
+        <div class="container">
+          <div class="feature__grid feature__grid--reversed reveal">
+            <div class="feature__image-wrap">
+              <img
+                src="./assets/images/feature-multi-property.png"
+                alt="Multi-property dashboard showing multiple homes with system counts, maintenance status, and room-by-room organization"
+                class="feature__image"
+                width="800"
+                height="600"
+                loading="lazy"
+                decoding="async"
+              >
+            </div>
+            <div class="feature__content">
+              <span class="feature__label">Multi-Property</span>
+              <h2 class="feature__title">Every home. Every system. One place.</h2>
+              <p class="feature__description">Whether you own one home or ten properties, manage them all from a single dashboard. Track systems room by room — from refrigerators and HVAC units to snow blowers and audio equipment. Warranties, maintenance, parts, and costs across your entire portfolio.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+    </div>
+
+    <!-- ════════════════════════════════════════════════════
+         5. HOW IT WORKS
+         ════════════════════════════════════════════════════ -->
+    <section class="how-it-works" id="how-it-works">
+      <div class="container">
+        <div class="section-header section-header--center reveal">
+          <h2 class="section-header__title">How it works</h2>
+          <p class="section-header__subtitle">Three simple steps to take control of every system in your home.</p>
+        </div>
+        <div class="steps reveal">
+          <div class="step">
+            <div class="step__number">1</div>
+            <h3 class="step__title">Add your property</h3>
+            <p class="step__description">Enter your home address and start building your system inventory.</p>
+          </div>
+          <div class="step">
+            <div class="step__number">2</div>
+            <h3 class="step__title">Snap a photo</h3>
+            <p class="step__description">Point your camera at any appliance label. OHB identifies it and finds the manual.</p>
+          </div>
+          <div class="step">
+            <div class="step__number">3</div>
+            <h3 class="step__title">OHB handles the rest</h3>
+            <p class="step__description">AI generates maintenance schedules, tracks warranties, manages parts, and answers questions.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ════════════════════════════════════════════════════
+         6. ADDITIONAL FEATURES GRID
+         ════════════════════════════════════════════════════ -->
+    <section class="extra-features">
+      <div class="container">
+        <div class="section-header section-header--center reveal">
+          <h2 class="section-header__title">Everything else you need</h2>
+          <p class="section-header__subtitle">Powerful tools that go beyond basic home management.</p>
+        </div>
+        <div class="extra-features__grid">
+
+          <!-- Activity Timeline -->
+          <div class="extra-feature reveal">
+            <svg class="extra-feature__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <polyline points="22 12 18 12 15 21 9 3 6 12 2 12"/>
+            </svg>
+            <h3 class="extra-feature__title">Activity Timeline</h3>
+            <p class="extra-feature__description">Track every maintenance event, system change, and action in one chronological feed.</p>
+          </div>
+
+          <!-- Cost Tracking -->
+          <div class="extra-feature reveal">
+            <svg class="extra-feature__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <line x1="12" y1="1" x2="12" y2="23"/>
+              <path d="M17 5H9.5a3.5 3.5 0 000 7h5a3.5 3.5 0 010 7H6"/>
+            </svg>
+            <h3 class="extra-feature__title">Cost Tracking</h3>
+            <p class="extra-feature__description">Monitor maintenance spending and parts costs across all your properties.</p>
+          </div>
+
+          <!-- Warranty Tracker -->
+          <div class="extra-feature reveal">
+            <svg class="extra-feature__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/>
+            </svg>
+            <h3 class="extra-feature__title">Warranty Tracker</h3>
+            <p class="extra-feature__description">Automatic warranty expiration tracking so you never miss coverage.</p>
+          </div>
+
+          <!-- Parts Management -->
+          <div class="extra-feature reveal">
+            <svg class="extra-feature__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M14.7 6.3a1 1 0 000 1.4l1.6 1.6a1 1 0 001.4 0l3.77-3.77a6 6 0 01-7.94 7.94l-6.91 6.91a2.12 2.12 0 01-3-3l6.91-6.91a6 6 0 017.94-7.94l-3.76 3.76z"/>
+            </svg>
+            <h3 class="extra-feature__title">Parts Management</h3>
+            <p class="extra-feature__description">Inventory replacement parts with supplier tracking and cost history.</p>
+          </div>
+
+          <!-- AI Chat -->
+          <div class="extra-feature reveal">
+            <svg class="extra-feature__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M21 15a2 2 0 01-2 2H7l-4 4V5a2 2 0 012-2h14a2 2 0 012 2z"/>
+            </svg>
+            <h3 class="extra-feature__title">AI Chat</h3>
+            <p class="extra-feature__description">Ask natural language questions about any system. Get answers from the actual manual.</p>
+          </div>
+
+          <!-- Dark Mode -->
+          <div class="extra-feature reveal">
+            <svg class="extra-feature__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M21 12.79A9 9 0 1111.21 3 7 7 0 0021 12.79z"/>
+            </svg>
+            <h3 class="extra-feature__title">Dark Mode</h3>
+            <p class="extra-feature__description">Beautiful interface in both light and dark themes.</p>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ════════════════════════════════════════════════════
+         7. TESTIMONIALS
+         ════════════════════════════════════════════════════ -->
+    <section class="testimonials">
+      <div class="container">
+        <div class="section-header section-header--center reveal">
+          <h2 class="section-header__title">What homeowners are saying</h2>
+        </div>
+        <div class="testimonials__grid">
+
+          <div class="testimonial reveal">
+            <div class="testimonial__stars">
+              <svg viewBox="0 0 20 20" fill="currentColor"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
+              <svg viewBox="0 0 20 20" fill="currentColor"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
+              <svg viewBox="0 0 20 20" fill="currentColor"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
+              <svg viewBox="0 0 20 20" fill="currentColor"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
+              <svg viewBox="0 0 20 20" fill="currentColor"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
+            </div>
+            <p class="testimonial__quote">"I used to spend hours hunting for manuals every time something broke. Now I just snap a photo and OHB does the rest. The maintenance scheduling alone has saved me thousands in emergency repair costs."</p>
+            <div class="testimonial__author">
+              <div class="testimonial__avatar">SM</div>
+              <div>
+                <div class="testimonial__name">Sarah M.</div>
+                <div class="testimonial__role">Homeowner, 3 properties</div>
+              </div>
+            </div>
+          </div>
+
+          <div class="testimonial reveal">
+            <div class="testimonial__stars">
+              <svg viewBox="0 0 20 20" fill="currentColor"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
+              <svg viewBox="0 0 20 20" fill="currentColor"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
+              <svg viewBox="0 0 20 20" fill="currentColor"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
+              <svg viewBox="0 0 20 20" fill="currentColor"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
+              <svg viewBox="0 0 20 20" fill="currentColor"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
+            </div>
+            <p class="testimonial__quote">"Managing rental properties was a nightmare until I found OHB. Every appliance across all my units is tracked with warranty dates, maintenance schedules, and parts info. It's like having a property manager in my pocket."</p>
+            <div class="testimonial__author">
+              <div class="testimonial__avatar">JR</div>
+              <div>
+                <div class="testimonial__name">James R.</div>
+                <div class="testimonial__role">Property investor</div>
+              </div>
+            </div>
+          </div>
+
+          <div class="testimonial reveal">
+            <div class="testimonial__stars">
+              <svg viewBox="0 0 20 20" fill="currentColor"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
+              <svg viewBox="0 0 20 20" fill="currentColor"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
+              <svg viewBox="0 0 20 20" fill="currentColor"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
+              <svg viewBox="0 0 20 20" fill="currentColor"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
+              <svg viewBox="0 0 20 20" fill="currentColor"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
+            </div>
+            <p class="testimonial__quote">"The AI chat feature is incredible. Instead of flipping through a 200-page manual, I just ask 'how do I clean the filter on my dishwasher?' and get the exact answer with the page reference. Game changer."</p>
+            <div class="testimonial__author">
+              <div class="testimonial__avatar">KL</div>
+              <div>
+                <div class="testimonial__name">Karen L.</div>
+                <div class="testimonial__role">First-time homeowner</div>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ════════════════════════════════════════════════════
+         8. PRICING
+         ════════════════════════════════════════════════════ -->
+    <section class="pricing" id="pricing">
+      <div class="container">
+        <div class="section-header section-header--center reveal">
+          <h2 class="section-header__title">Simple, transparent pricing</h2>
+          <p class="section-header__subtitle">Start for free. Upgrade when you need more.</p>
+        </div>
+        <div class="pricing__grid">
+
+          <!-- Free Tier -->
+          <div class="pricing-card reveal">
+            <div class="pricing-card__name">Home Starter</div>
+            <div class="pricing-card__price">
+              <span class="pricing-card__price-amount">$0</span>
+              <span class="pricing-card__price-period">/month</span>
+            </div>
+            <p class="pricing-card__subtitle">Perfect for managing your primary home.</p>
+            <ul class="pricing-card__features" role="list">
+              <li>
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
+                1 property
+              </li>
+              <li>
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
+                10 systems
+              </li>
+              <li>
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
+                AI manual finder
+              </li>
+              <li>
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
+                Basic maintenance scheduling
+              </li>
+            </ul>
+            <a href="https://dev.openhomebase.com/signup" class="btn--primary pricing-card__cta" target="_blank" rel="noopener noreferrer">Get Started Free</a>
+          </div>
+
+          <!-- Pro Tier -->
+          <div class="pricing-card pricing-card--featured reveal">
+            <div class="pricing-card__badge">Coming Soon</div>
+            <div class="pricing-card__name">Property Pro</div>
+            <div class="pricing-card__price">
+              <span class="pricing-card__price-amount" style="font-size: var(--text-xl);">Coming Soon</span>
+            </div>
+            <p class="pricing-card__subtitle">For property investors and serious homeowners.</p>
+            <ul class="pricing-card__features" role="list">
+              <li>
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
+                Unlimited properties
+              </li>
+              <li>
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
+                Unlimited systems
+              </li>
+              <li>
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
+                Priority AI processing
+              </li>
+              <li>
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
+                Advanced analytics
+              </li>
+              <li>
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
+                API access
+              </li>
+            </ul>
+            <a href="https://dev.openhomebase.com/signup" class="btn--secondary pricing-card__cta" target="_blank" rel="noopener noreferrer">Join Waitlist</a>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ════════════════════════════════════════════════════
+         9. FINAL CTA
+         ════════════════════════════════════════════════════ -->
+    <section class="final-cta">
+      <div class="container reveal">
+        <h2 class="final-cta__title">Take control of your home today</h2>
+        <p class="final-cta__subtitle">Join homeowners who stopped guessing and started managing.</p>
+        <a href="https://dev.openhomebase.com/signup" class="btn--primary btn--primary--lg" target="_blank" rel="noopener noreferrer">Get Started Free</a>
+      </div>
+    </section>
+  </main>
+
+  <!-- ════════════════════════════════════════════════════
+       10. FOOTER
+       ════════════════════════════════════════════════════ -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer__inner">
+        <a href="#" class="footer__logo" aria-label="Open Home Base">
+          <svg width="24" height="24" viewBox="0 0 32 32" fill="none" aria-hidden="true">
+            <path d="M16 4L4 14.5V27a1 1 0 001 1h7v-8a1 1 0 011-1h6a1 1 0 011 1v8h7a1 1 0 001-1V14.5L16 4z" stroke="currentColor" stroke-width="2" stroke-linejoin="round" fill="none"/>
+            <circle cx="16" cy="17" r="2.5" stroke="currentColor" stroke-width="1.5" fill="none"/>
+            <path d="M16 14.5V12M18.2 15.8L19.8 14.2M13.8 15.8L12.2 14.2M16 19.5V21M18.2 18.2L19.8 19.8M13.8 18.2L12.2 19.8" stroke="currentColor" stroke-width="1.2" stroke-linecap="round"/>
+          </svg>
+          <span>Open Home Base</span>
+        </a>
+        <nav class="footer__links" aria-label="Footer navigation">
+          <a href="#features">Features</a>
+          <a href="#how-it-works">How It Works</a>
+          <a href="#pricing">Pricing</a>
+          <a href="https://dev.openhomebase.com" target="_blank" rel="noopener noreferrer">Log In</a>
+        </nav>
+      </div>
+      <div class="footer__bottom">
+        <span class="footer__copyright">&copy; 2025 Open Home Base. All rights reserved.</span>
+        <a href="https://www.perplexity.ai/computer" class="footer__attribution" target="_blank" rel="noopener noreferrer">Created with Perplexity Computer</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="app.js" defer></script>
+</body>
+</html>
